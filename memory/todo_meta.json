@@ -1,0 +1,48 @@
+{
+  "todos": {
+    "Coordinator": {
+      "1": {
+        "id": "1",
+        "content": "Vollständiges politisches Planspiel für Deutschland entwickeln",
+        "details": "Ein komplexes interaktives Webspiel mit 40 Entscheidungen, dynamischen Bewertungssystemen, Koalitionsmechaniken, Wahlen, Timer-System und umfassendem Dashboard. Zeitraum: 2025-2037, 3 Legislaturperioden.",
+        "status": "completed",
+        "priority": "high"
+      },
+      "2": {
+        "id": "2",
+        "content": "Spielarchitektur und Kern-Features implementieren",
+        "details": "- Timer-System (Entscheidungszeit tracking)\n- Dashboard mit allen Bewertungsvariablen\n- Budgetverwaltung (25 Mrd € pro Jahr)\n- Schuldenverwaltung mit Zinssystem\n- Dynamische Diagramme und Widgets\n- Spielstand-Speicherung",
+        "status": "completed",
+        "priority": "high"
+      },
+      "3": {
+        "id": "3",
+        "content": "40 Entscheidungen mit komplexer Bewertungslogik entwickeln",
+        "details": "- Entscheidungen in 13 Politikbereichen\n- Je 4-6 Entscheidungsoptionen pro Entscheidung\n- Bewertung aller 20+ Bewertungsvariablen\n- Dynamische Abhängigkeiten und Ereignisse\n- Detaillierte Erklärungen für alle Auswirkungen\n- ID-System für Entscheidungsverfolgung",
+        "status": "completed",
+        "priority": "high"
+      },
+      "4": {
+        "id": "4",
+        "content": "Parteien-System und Koalitionsmechanik",
+        "details": "- 7 Parteien mit dynamischen Umfragewerten\n- Koalitionspartner-Zufriedenheit tracking\n- Parteiprofile mit Forderungen und roten Linien\n- Koalitionsverhandlungen nach Wahlen\n- Beziehungsmatrix zwischen allen Parteien",
+        "status": "completed",
+        "priority": "high"
+      },
+      "5": {
+        "id": "5",
+        "content": "Wahl- und Kampagnensystem",
+        "details": "- Wahlkampf mit Wahlversprechen\n- Wahlen alle 4 Jahre (2029, 2033, 2037)\n- Neuwahlen bei Koalitionsbruch\n- Regierungsbildung nach Wahlen\n- Misstrauensvotum-Mechanik",
+        "status": "completed",
+        "priority": "high"
+      },
+      "6": {
+        "id": "6",
+        "content": "Auswertungs- und Ereignissystem",
+        "details": "- Automatische Jahresauswertungen\n- Legislaturperioden-Auswertungen\n- Dynamische Ereignisse basierend auf Entscheidungen\n- Entscheidungshistorie-Tab\n- Gesamtauswertung am Spielende",
+        "status": "completed",
+        "priority": "high"
+      }
+    }
+  }
+}
